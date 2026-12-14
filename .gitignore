@@ -1,0 +1,22 @@
+# Vivado / XSim generated artifacts
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.vcd
+xsim.dir/
+.Xil/
+vivado*.backup.log
+vivado*.backup.jou
+
+# Temporary simulation workdirs
+sim/work/
+sim/*.wdb
+sim/*.vcd
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
